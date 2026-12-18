@@ -109,9 +109,7 @@ function Products() {
               </Link>
 
               <p className="category-label">{product.category}</p>
-
               <h3>{product.name}</h3>
-
               <p className="price">₹{product.price}</p>
 
               <Link to={`/products/${product.id}`} className="details-link">

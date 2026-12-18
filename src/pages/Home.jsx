@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 
 function Home() {
@@ -41,9 +40,7 @@ function Home() {
       <section className="home-intro">
         <p className="tagline">WHY SHOP WITH US?</p>
         <h2>Shopping Made Simple.</h2>
-        <p>
-          Discover products you love, all in one place.
-        </p>
+        <p>Discover products you love, all in one place.</p>
 
         <div className="benefit-grid">
           <div className="benefit-card">

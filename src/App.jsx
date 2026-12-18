@@ -1,6 +1,10 @@
 
+<<<<<<< HEAD
 import { HashRouter, Routes, Route, Link } from "react-router-dom";
 
+=======
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+>>>>>>> origin/main
 import Checkout from "./pages/Checkout";
 import Home from "./pages/Home";
 import Products from "./pages/Products";
@@ -53,9 +57,15 @@ function AppContent() {
 function App() {
   return (
     <CartProvider>
+<<<<<<< HEAD
       <HashRouter>
         <AppContent />
       </HashRouter>
+=======
+      <BrowserRouter>
+        <AppContent />
+      </BrowserRouter>
+>>>>>>> origin/main
     </CartProvider>
   );
 }
